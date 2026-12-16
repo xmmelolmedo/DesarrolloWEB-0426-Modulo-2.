@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raíces Roasters | Café de Especialidad</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>☕ Raíces Roasters</h1>
+    <nav>
+      <a href="#">Nuestro Café</a>
+      <a href="#">Mi Pedido</a>
+      <a href="#">Contacto</a>
+      <a href="#">Sobre Nosotros</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="galeria" class="producto-container">
+      <div class="galeria-box">
+        <img id="imagen-principal" src="https://images.unsplash.com/photo-1553292218-4892c2e7e1ae?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Café de especialidad">
+        <div id="contenedor-miniaturas" class="miniaturas">
+        </div>
+      </div>
+
+      <div class="info-producto">
+        <span id="etiqueta-cafe" class="etiqueta">Cosecha 2026 • Tueste Medio</span>
+        <h2 id="titulo-cafe">Café Colombia - Reserva Especial</h2>
+        <p id="precio-cafe" class="precio">$ 18.500</p>
+        <p id="descripcion-cafe" class="descripcion">
+          Notas de chocolate amargo, caramelo tostado y un toque cítrico suave. Ideal para espresso o prensa francesa.
+        </p>
+        <button id="btn-cambiar-brasil">Ver otra variedad - Café Brasil</button>
+      </div>
+    </section>
+
+    <!--  LISTA DE TAREAS (LISTA DE PEDIDO / ACCESORIOS) -->
+    <section id="lista-pedido" class="pedido-container">
+      <h2>Arma tu propia Caja de Café</h2>
+      <p>Agrega variedades que te hayan gustado, tipo o accesorios a tu lista:</p>
+      
+      <div class="input-group">
+        <input type="text" id="input-item" placeholder="Ej: 250g Colombia Molienda Italiana...">
+        <button id="btn-agregar">Agregar al pedido</button>
+      </div>
+
+      <ul id="lista-items">
+        <!-- JavaScript suma acá los pedidos -->
+      </ul>
+    </section>
+  </main>
+
+
+  <footer>
+    <p> Raíces Roasters- Todos los derechos reservados © 2026</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
